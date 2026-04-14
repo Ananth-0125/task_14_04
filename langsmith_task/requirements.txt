@@ -1,0 +1,3 @@
+google-genai
+langsmith
+python-dotenv
